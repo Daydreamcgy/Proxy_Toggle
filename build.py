@@ -17,7 +17,7 @@ def build():
         '--add-data=on.ico;.',   # 将图标文件打包进 EXE (Windows 下使用 ; 分隔)
         '--add-data=off.ico;.',
         '--clean',               # 清理临时文件
-        '--name=代理开关'         # 设置生成的文件名为“代理开关.exe”
+        '--name=proxy_toggle'         # 设置生成的文件名为“proxy_toggle.exe”
     ]
     
     PyInstaller.__main__.run(params)

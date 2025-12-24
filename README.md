@@ -18,7 +18,7 @@
 ## 🚀 快速开始
 
 ### 直接运行 (推荐)
-1. 前往 [Releases](https://github.com/Daydreamcgy/Proxy_Toggle/releases) 下载最新的 `代理开关.exe`。
+1. 前往 [Releases](https://github.com/Daydreamcgy/Proxy_Toggle/releases) 下载最新的 `proxy_toggle.exe`。
 2. 双击运行即可在右下角看到图标。
 
 ### 源码运行
@@ -44,10 +44,10 @@
 
 如果你想自行打包成 EXE 文件，可以使用项目提供的 `build.py` 脚本：
 
-```bash
+bash
 pip install pyinstaller
 python build.py
-```
+
 打包后的文件将存放在 `dist` 目录下。
 
 ## 📂 项目结构
